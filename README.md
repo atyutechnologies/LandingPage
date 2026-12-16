@@ -30,3 +30,6 @@ A responsive, dark premium landing page for ATYU Technologies, built with Next.j
 - TypeScript
 - Lucide React icons
 - Custom responsive CSS (no component library)
+
+
+Brand assets: the supplied official ATYU negative-space logo is stored at `public/atyu-logo.png` and is used in the navigation, About section, footer, browser favicon, and Apple touch icon. The favicon includes a light circular field so the dark lettering remains legible on dark taskbars. The interface accent palette is matched to the logo green.

@@ -20,7 +20,7 @@ const steps = [
 
 function Logo({ light = false }: { light?: boolean }) {
   return <a href="#top" className={`brand ${light ? "brand-light" : ""}`} aria-label="ATYU Technologies home">
-    <span className="brand-mark brand-at-mark" aria-hidden="true">@</span>
+    <img className="brand-logo-image" src="/atyu-logo.png" alt="" aria-hidden="true" />
     <span className="brand-word">ATYU<span className="brand-dot">.</span><small>TECHNOLOGIES</small></span>
   </a>;
 }
@@ -128,7 +128,7 @@ export default function Home() {
 
       <section className="about-section" id="about">
         <div className="container about-inner">
-          <div className="about-mark"><div className="big-at">@</div><span>ATYU / EST. TO BUILD WHAT MATTERS</span></div>
+          <div className="about-mark"><img className="about-logo-image" src="/atyu-logo.png" alt="ATYU logo" /><span>ATYU / EST. TO BUILD WHAT MATTERS</span></div>
           <div className="about-copy"><SectionLabel number="04">WHY ATYU</SectionLabel><h2>More than a service.<br/><span>A technology partner.</span></h2><p>ATYU is built on a simple belief: useful innovation happens when people, engineering and execution come together. We take ownership of the details, stay curious about emerging technology and keep the real-world outcome in focus.</p>
             <div className="principles"><div><Check size={15}/> <span>Think from the problem</span></div><div><Check size={15}/> <span>Build across disciplines</span></div><div><Check size={15}/> <span>Make technology useful</span></div><div><Check size={15}/> <span>Stay for the next iteration</span></div></div>
           </div>
